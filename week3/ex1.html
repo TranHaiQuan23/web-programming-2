@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="ex1.css"> -->
+    <title>Document</title>
+</head>
+<body>
+    <p>Enter height (Hour): </p>
+    <input type="text" id="heightInput" />
+    <br>
+
+    <p>Enter width (Minute): </p>
+    <input type="text" id="widthInput" />
+    <br>
+
+    <button onclick="calculateArea()">Calculate Area</button>
+    <button onclick="calculatePerimester()" >calculatePerimester</button>
+    <button onclick="calculateAverage()">calculateAverage</button>
+    <button onclick="calculateBMI()">calculateBMI</button>
+    <button onclick="calculateTotalMinute()">calculateTotalMinute</button>
+    <button onclick="findMaxValue()">findMaxValue</button>
+    <button onclick="resetFields()">Reset</button> 
+    <p id="result"></p>
+    <br>
+    
+    <script src="calerea.js"></script>
+    <script src="calperimester.js" ></script>
+    <script src="calcAverage.js" ></script>
+    <script src="calcBMI.js"></script>
+    <script src="calctotalminute.js"></script>
+    <script>
+        function resetFields() {
+            document.getElementById("heightInput").value = ""; 
+            document.getElementById("widthInput").value = "";  
+            document.getElementById("result").innerHTML = "";  
+        }
+    </script>
+</body>
+</html>
